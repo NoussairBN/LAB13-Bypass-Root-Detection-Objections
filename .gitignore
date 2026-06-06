@@ -1,0 +1,16 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Python / tooling caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local binaries and temporary files
+frida-server
+*.apk
+*.tmp
